@@ -25,6 +25,6 @@ default = true
 ```
  # How can i run a manifest?
 running a manifest is extremely simple, just follow these steps
-````bash
+```bash
 runit apply <manifest-path>
 ```
